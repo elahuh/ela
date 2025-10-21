@@ -1,0 +1,23 @@
+# Node Modules 
+node_modules/
+
+# Build Output
+dist/
+
+8# Environment Variables
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+#OS-specific Files
+.DS_Store
+Thumbs.debug
+
+# Editor Directories and Files
+.idea/
+.vscode/
+*.swp
